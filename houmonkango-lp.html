@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <title>さくら訪問看護ステーション｜オープニングスタッフ募集中</title>
+  <meta name="description" content="さくら訪問看護ステーションのオープニングスタッフ募集。月給38万円〜、土日休み、残業ほぼなし。地域密着で「その人らしい暮らし」を支える訪問看護で働きませんか？まずは気軽な茶話会からどうぞ。">
+  <meta property="og:title" content="さくら訪問看護ステーション｜オープニングスタッフ募集">
+  <meta property="og:description" content="地域に根ざした新しい訪問看護ステーションでオープニングから一緒に創り上げませんか？">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #1a7a6e;
+      --primary-dark: #135e54;
+      --primary-light: #e6f5f3;
+      --secondary: #f4a728;
+      --accent: #e05555;
+      --text: #2d3748;
+      --text-muted: #718096;
+      --bg: #fafaf8;
+      --bg-warm: #fdf8f2;
+      --white: #ffffff;
+      --border: #e2e8f0;
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+      --radius: 12px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-feature-settings: "palt" 1;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.8;
+      letter-spacing: 0.04em;
+      word-break: break-all;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Noto Serif JP', serif;
+      letter-spacing: 0.08em;
+      line-height: 1.5;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+    .container-wide { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* ======================== HEADER ======================== */
+    .header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      height: 64px;
+    }
+    .header-inner {
+      max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;
+      height: 100%; display: flex; align-items: center; gap: 1.5rem;
+    }
+    .logo {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1rem; font-weight: 700;
+      color: var(--primary); white-space: nowrap;
+      display: flex; align-items: center; gap: 0.4rem;
+    }
+    .logo-icon { font-size: 1.3rem; }
+    .header-nav { display: flex; gap: 1.5rem; margin-left: auto; }
+    .header-nav a {
+      font-size: 0.78rem; color: var(--text-muted);
+      transition: color 0.2s; white-space: nowrap;
+    }
+    .header-nav a:hover { color: var(--primary); }
+    .header-cta { display: flex; gap: 0.75rem; align-items: center; margin-left: 1rem; }
+    .btn-header-tel {
+      display: flex; flex-direction: column; align-items: center;
+      font-size: 0.7rem; color: var(--primary); gap: 0;
+    }
+    .btn-header-tel strong { font-size: 0.9rem; }
+    .btn-sm {
+      padding: 0.45rem 1rem; border-radius: 4px;
+      font-size: 0.78rem; font-weight: 700; white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .btn-outline {
+      border: 1.5px solid var(--primary); color: var(--primary);
+    }
+    .btn-outline:hover { background: var(--primary); color: white; }
+    .btn-fill { background: var(--primary); color: white; }
+    .btn-fill:hover { background: var(--primary-dark); }
+
+    @media (max-width: 768px) {
+      .header-nav { display: none; }
+      .btn-header-tel strong { font-size: 0.8rem; }
+    }
+
+    /* ======================== MOBILE BOTTOM BAR ======================== */
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0;
+      z-index: 999; background: white;
+      border-top: 1px solid var(--border);
+      padding: 0.6rem 1rem env(safe-area-inset-bottom);
+      gap: 0.5rem;
+    }
+    .mobile-bar a {
+      flex: 1; display: flex; align-items: center; justify-content: center;
+      padding: 0.7rem; border-radius: 6px;
+      font-size: 0.78rem; font-weight: 700;
+    }
+    .mobile-bar .tel-btn { background: var(--primary-light); color: var(--primary); }
+    .mobile-bar .tea-btn { background: var(--secondary); color: white; }
+    .mobile-bar .apply-btn { background: var(--primary); color: white; }
+    @media (max-width: 768px) { .mobile-bar { display: flex; } }
+
+    /* ======================== HERO ======================== */
+    .hero {
+      min-height: 100svh;
+      background: linear-gradient(160deg, #0f4c42 0%, #1a7a6e 50%, #2a9d8f 100%);
+      display: flex; align-items: center;
+      padding-top: 64px; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 70% 50%, rgba(255,255,255,0.06) 0%, transparent 60%);
+    }
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto; padding: 4rem 1.5rem;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 4rem; align-items: center;
+    }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(255,255,255,0.15); color: rgba(255,255,255,0.9);
+      padding: 0.35rem 1rem; border-radius: 100px;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: white; line-height: 1.5; margin-bottom: 1.5rem;
+    }
+    .hero h1 span { color: #7eddd4; }
+    .hero-sub {
+      color: rgba(255,255,255,0.85); font-size: 1rem;
+      margin-bottom: 2rem; line-height: 1.9;
+    }
+    .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-hero-primary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 1rem 2rem; background: var(--secondary); color: white;
+      border-radius: 6px; font-size: 1rem; font-weight: 700;
+      box-shadow: 0 6px 20px rgba(244,167,40,0.4);
+      transition: all 0.2s;
+    }
+    .btn-hero-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(244,167,40,0.5); }
+    .btn-hero-secondary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.9rem 1.8rem;
+      border: 2px solid rgba(255,255,255,0.6); color: white;
+      border-radius: 6px; font-size: 0.95rem; font-weight: 600;
+      transition: all 0.2s;
+    }
+    .btn-hero-secondary:hover { background: rgba(255,255,255,0.1); }
+    .hero-visual {
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px; padding: 2.5rem;
+      border: 1px solid rgba(255,255,255,0.15);
+      backdrop-filter: blur(4px);
+    }
+    .hero-nurse-icon { font-size: 5rem; text-align: center; margin-bottom: 1rem; }
+    .hero-card-title {
+      font-family: 'Noto Serif JP', serif;
+      color: white; font-size: 1.1rem; text-align: center; margin-bottom: 1.5rem;
+    }
+    .hero-features { display: flex; flex-direction: column; gap: 0.75rem; }
+    .hero-feature {
+      display: flex; align-items: center; gap: 0.75rem;
+      background: rgba(255,255,255,0.1); padding: 0.75rem 1rem;
+      border-radius: 8px; color: white; font-size: 0.9rem;
+    }
+    .hero-feature-icon { font-size: 1.2rem; flex-shrink: 0; }
+    @media (max-width: 768px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 2rem; padding: 3rem 1.5rem; }
+      .hero-visual { display: none; }
+    }
+
+    /* ======================== OPENING BADGE ======================== */
+    .opening-banner {
+      background: var(--secondary); color: white;
+      text-align: center; padding: 0.8rem;
+      font-size: 0.9rem; font-weight: 700; letter-spacing: 0.1em;
+    }
+
+    /* ======================== SECTIONS ======================== */
+    .section { padding: 5rem 0; }
+    .section-alt { background: var(--bg-warm); }
+    .section-green { background: var(--primary-light); }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em;
+      color: var(--primary); text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+      color: var(--text); margin-bottom: 1rem;
+    }
+    .section-title-center { text-align: center; }
+    .section-lead {
+      color: var(--text-muted); font-size: 0.95rem; line-height: 1.9;
+      max-width: 640px; margin: 0 auto 3rem;
+      text-align: center;
+    }
+    .divider {
+      width: 40px; height: 3px; background: var(--primary);
+      margin: 1rem 0 2rem;
+    }
+    .divider-center { margin: 1rem auto 2rem; }
+
+    /* ======================== INTRO ======================== */
+    .intro-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+    }
+    .intro-image {
+      aspect-ratio: 4/3; background: linear-gradient(135deg, #d4edea, #a8d8d2);
+      border-radius: 16px; display: flex; align-items: center; justify-content: center;
+      font-size: 6rem; position: relative; overflow: hidden;
+    }
+    .intro-image-placeholder {
+      position: absolute; bottom: 1.5rem; left: 1.5rem; right: 1.5rem;
+      background: rgba(255,255,255,0.8); border-radius: 8px;
+      padding: 0.75rem 1rem; font-size: 0.78rem; color: var(--text-muted);
+      backdrop-filter: blur(4px);
+    }
+    @media (max-width: 768px) { .intro-grid { grid-template-columns: 1fr; gap: 2rem; } }
+
+    /* ======================== STAFF ======================== */
+    .staff-card {
+      display: grid; grid-template-columns: 280px 1fr; gap: 3rem;
+      background: white; border-radius: 16px; padding: 2.5rem;
+      box-shadow: var(--shadow);
+    }
+    .staff-photo {
+      aspect-ratio: 3/4; background: linear-gradient(135deg, #d4edea, #a8d8d2);
+      border-radius: 12px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 0.5rem;
+      font-size: 4rem; color: var(--primary-light);
+    }
+    .staff-photo-placeholder { font-size: 0.75rem; color: var(--text-muted); text-align: center; padding: 1rem; }
+    .staff-title {
+      font-size: 0.78rem; color: var(--primary); font-weight: 700;
+      letter-spacing: 0.1em; margin-bottom: 0.5rem;
+    }
+    .staff-name {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.5rem; margin-bottom: 0.3rem;
+    }
+    .staff-name-en { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+    .staff-bio { font-size: 0.93rem; line-height: 2; color: var(--text); }
+    .staff-bio p { margin-bottom: 1em; }
+    @media (max-width: 768px) {
+      .staff-card { grid-template-columns: 1fr; gap: 1.5rem; }
+      .staff-photo { aspect-ratio: 3/2; }
+    }
+
+    /* ======================== INTERVIEWS ======================== */
+    .interview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .interview-card {
+      background: white; border-radius: 12px; overflow: hidden;
+      box-shadow: var(--shadow); transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .interview-card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(0,0,0,0.12); }
+    .interview-thumb {
+      aspect-ratio: 16/10;
+      background: linear-gradient(135deg, #d4edea 0%, #a8d8d2 100%);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3rem; position: relative;
+    }
+    .interview-num {
+      position: absolute; top: 0.75rem; left: 0.75rem;
+      background: var(--primary); color: white;
+      width: 28px; height: 28px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.75rem; font-weight: 700;
+    }
+    .interview-body { padding: 1.25rem; }
+    .interview-body h4 { font-size: 0.9rem; margin-bottom: 0.75rem; line-height: 1.6; }
+    .link-more {
+      font-size: 0.8rem; color: var(--primary); font-weight: 700;
+      display: inline-flex; align-items: center; gap: 0.3rem;
+    }
+    @media (max-width: 768px) { .interview-grid { grid-template-columns: 1fr; } }
+
+    /* ======================== CTA BANNER ======================== */
+    .cta-banner {
+      background: var(--primary); color: white;
+      border-radius: 16px; padding: 2.5rem; text-align: center;
+    }
+    .cta-banner-sub { font-size: 0.78rem; letter-spacing: 0.2em; opacity: 0.8; margin-bottom: 0.75rem; }
+    .cta-banner h3 { font-family: 'Noto Serif JP', serif; font-size: 1.4rem; margin-bottom: 1.5rem; }
+    .btn-cta-main {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 1rem 2.5rem; background: var(--secondary); color: white;
+      border-radius: 6px; font-size: 1rem; font-weight: 700;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2); transition: all 0.2s;
+    }
+    .btn-cta-main:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(0,0,0,0.3); }
+
+    /* ======================== MERITS ======================== */
+    .merit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .merit-card {
+      background: white; border-radius: 12px; padding: 2rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border-top: 3px solid var(--primary);
+    }
+    .merit-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .merit-card h4 { font-size: 1rem; margin-bottom: 0.75rem; color: var(--primary); }
+    .merit-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.8; }
+    @media (max-width: 768px) { .merit-grid { grid-template-columns: 1fr; } }
+
+    /* ======================== SCHEDULE ======================== */
+    .schedule-list { display: flex; flex-direction: column; gap: 0; }
+    .schedule-item {
+      display: grid; grid-template-columns: 90px 1fr;
+      gap: 0; align-items: stretch;
+    }
+    .schedule-time {
+      background: var(--primary); color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.9rem; font-weight: 700; padding: 1.25rem 0;
+      letter-spacing: 0.05em;
+    }
+    .schedule-item:first-child .schedule-time { border-radius: 8px 0 0 0; }
+    .schedule-item:last-child .schedule-time { border-radius: 0 0 0 8px; }
+    .schedule-content {
+      background: white; padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .schedule-item:last-child .schedule-content { border-bottom: none; border-radius: 0 0 8px 0; }
+    .schedule-item:first-child .schedule-content { border-radius: 0 8px 0 0; }
+    .schedule-content h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.25rem; }
+    .schedule-content p { font-size: 0.85rem; color: var(--text-muted); }
+
+    /* ======================== TEA PARTY ======================== */
+    .tea-intro {
+      background: white; border-radius: 16px; padding: 2.5rem;
+      margin-bottom: 2.5rem; box-shadow: var(--shadow); text-align: center;
+    }
+    .tea-intro p { font-size: 0.95rem; line-height: 2; color: var(--text); max-width: 640px; margin: 0 auto 1.5rem; }
+    .tea-menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .tea-menu-card {
+      background: white; border-radius: 12px; overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .tea-menu-thumb {
+      aspect-ratio: 16/9;
+      background: linear-gradient(135deg, var(--primary-light), #c8e8e4);
+      display: flex; align-items: center; justify-content: center; font-size: 2.5rem;
+      position: relative;
+    }
+    .tea-menu-num {
+      position: absolute; top: 0.5rem; left: 0.5rem;
+      width: 24px; height: 24px; background: var(--primary);
+      color: white; border-radius: 50%; display: flex;
+      align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700;
+    }
+    .tea-menu-card h4 { font-size: 0.88rem; padding: 0.75rem 1rem 0.25rem; }
+    .tea-menu-card p { font-size: 0.78rem; color: var(--text-muted); padding: 0 1rem 1rem; line-height: 1.7; }
+    @media (max-width: 768px) { .tea-menu-grid { grid-template-columns: 1fr; } }
+
+    /* ======================== TYPE ======================== */
+    .type-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .type-card { background: white; border-radius: 16px; padding: 2rem; box-shadow: var(--shadow); }
+    .type-card-good { border-top: 4px solid var(--primary); }
+    .type-card-bad { border-top: 4px solid #e2e8f0; }
+    .type-header {
+      display: flex; align-items: center; gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .type-icon { font-size: 2rem; }
+    .type-header h4 { font-size: 1.05rem; }
+    .type-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+    .type-list li {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      font-size: 0.88rem; line-height: 1.7;
+    }
+    .type-list li::before { content: '✓'; color: var(--primary); font-weight: 700; flex-shrink: 0; margin-top: 0.1em; }
+    .type-card-bad .type-list li::before { content: '–'; color: var(--text-muted); }
+    @media (max-width: 768px) { .type-grid { grid-template-columns: 1fr; } }
+
+    /* ======================== RECRUITMENT ======================== */
+    .recruit-table {
+      width: 100%; background: white; border-radius: 12px;
+      overflow: hidden; box-shadow: var(--shadow);
+    }
+    .recruit-row {
+      display: grid; grid-template-columns: 140px 1fr;
+      border-bottom: 1px solid var(--border);
+    }
+    .recruit-row:last-child { border-bottom: none; }
+    .recruit-label {
+      background: var(--primary-light); padding: 1.25rem 1.5rem;
+      font-size: 0.85rem; font-weight: 700; color: var(--primary);
+      display: flex; align-items: flex-start; gap: 0.5rem;
+    }
+    .recruit-value {
+      padding: 1.25rem 1.5rem; font-size: 0.88rem; line-height: 1.9;
+    }
+    .recruit-value strong { color: var(--primary); }
+    .recruit-badge {
+      display: inline-flex; background: var(--primary-light);
+      color: var(--primary); font-size: 0.75rem; font-weight: 700;
+      padding: 0.2rem 0.6rem; border-radius: 4px; margin-right: 0.5rem;
+    }
+    .welfare-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+    .welfare-tag {
+      background: var(--primary-light); color: var(--primary);
+      font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+    }
+    @media (max-width: 768px) {
+      .recruit-row { grid-template-columns: 1fr; }
+      .recruit-label { padding: 0.75rem 1rem; }
+      .recruit-value { padding: 0.75rem 1rem; }
+    }
+
+    /* ======================== FLOW ======================== */
+    .flow-steps { display: flex; align-items: center; gap: 0; justify-content: center; }
+    .flow-step {
+      display: flex; flex-direction: column; align-items: center;
+      gap: 0.75rem; flex: 1; max-width: 200px;
+    }
+    .flow-num {
+      width: 56px; height: 56px; background: var(--primary); color: white;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em;
+      flex-direction: column;
+    }
+    .flow-num-sub { font-size: 1rem; }
+    .flow-step-icon { font-size: 2rem; }
+    .flow-step h4 { font-size: 0.95rem; text-align: center; }
+    .flow-step p { font-size: 0.78rem; color: var(--text-muted); text-align: center; line-height: 1.7; }
+    .flow-arrow { font-size: 1.5rem; color: var(--primary); padding: 0 0.5rem; flex-shrink: 0; }
+    .flow-note {
+      background: var(--primary-light); border-radius: 8px; padding: 1rem 1.5rem;
+      font-size: 0.85rem; color: var(--primary); text-align: center; margin-top: 2rem;
+    }
+    @media (max-width: 768px) {
+      .flow-steps { flex-direction: column; }
+      .flow-arrow { transform: rotate(90deg); }
+    }
+
+    /* ======================== ABOUT ======================== */
+    .about-services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
+    .about-card {
+      background: white; border-radius: 12px; padding: 1.5rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      display: flex; flex-direction: column; gap: 0.5rem;
+    }
+    .about-card-icon { font-size: 2rem; }
+    .about-card h4 { font-size: 0.95rem; color: var(--primary); }
+    .about-card p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.7; }
+    @media (max-width: 768px) { .about-services { grid-template-columns: 1fr; } }
+
+    /* ======================== FAQ ======================== */
+    .faq-list { display: flex; flex-direction: column; gap: 0.75rem; }
+    .faq-item { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    .faq-question {
+      display: flex; align-items: center; gap: 1rem;
+      padding: 1.25rem 1.5rem; cursor: pointer; user-select: none;
+      font-weight: 700; font-size: 0.93rem;
+    }
+    .faq-q { color: var(--primary); font-weight: 900; font-size: 1.1rem; flex-shrink: 0; }
+    .faq-answer {
+      display: none; padding: 0 1.5rem 1.25rem 1.5rem;
+      padding-left: calc(1.5rem + 1rem + 1.1rem);
+      font-size: 0.88rem; color: var(--text-muted); line-height: 2;
+    }
+    .faq-answer.open { display: block; }
+    .faq-toggle { margin-left: auto; font-size: 1.2rem; color: var(--primary); transition: transform 0.2s; }
+    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+
+    /* ======================== FOOTER ======================== */
+    .footer { background: #1a2e2b; color: rgba(255,255,255,0.8); padding: 3rem 0 2rem; }
+    .footer-inner { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+    .footer-logo { font-family: 'Noto Serif JP', serif; font-size: 1.1rem; color: white; margin-bottom: 1rem; }
+    .footer-info { font-size: 0.82rem; line-height: 2.1; margin-bottom: 2rem; }
+    .footer-links { display: flex; gap: 2rem; flex-wrap: wrap; margin-bottom: 2rem; }
+    .footer-links a { font-size: 0.8rem; color: rgba(255,255,255,0.6); }
+    .footer-links a:hover { color: white; }
+    .footer-copy { font-size: 0.75rem; color: rgba(255,255,255,0.4); padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); }
+    @media (max-width: 768px) { .footer { padding-bottom: calc(2rem + env(safe-area-inset-bottom) + 70px); } }
+
+    /* ======================== SCROLL ANIMATION ======================== */
+    .animate-on-scroll {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .animate-on-scroll.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="top">
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-icon">🌸</span>
+      さくら訪問看護ステーション
+    </a>
+    <nav class="header-nav">
+      <a href="#staff">スタッフ</a>
+      <a href="#merit">魅力</a>
+      <a href="#schedule">1日の流れ</a>
+      <a href="#tea-party">茶話会</a>
+      <a href="#recruitment">募集要項</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:00-0000-0000" class="btn-header-tel">
+        <span>📞</span>
+        <strong>00-0000-0000</strong>
+      </a>
+      <a href="#tea-party" class="btn-sm btn-outline">茶話会に参加</a>
+      <a href="#contact" class="btn-sm btn-fill">応募する</a>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE BOTTOM BAR -->
+<div class="mobile-bar">
+  <a href="tel:00-0000-0000" class="tel-btn">📞 電話する</a>
+  <a href="#tea-party" class="tea-btn">☕ 茶話会参加</a>
+  <a href="#contact" class="apply-btn">✏️ 応募する</a>
+</div>
+
+<!-- OPENING BANNER -->
+<div class="opening-banner">
+  🌸 2025年10月オープン予定｜オープニングスタッフ募集中
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-tag">✨ 訪問看護ステーション オープニング募集</div>
+      <h1>
+        患者さんと、もっと<br>
+        <span>深く向き合える</span><br>
+        看護を。
+      </h1>
+      <p class="hero-sub">
+        病院の慌ただしさの中で<br>
+        「もっとこうしたい」と感じていた方へ。<br>
+        ここには、一人ひとりと丁寧に向き合える環境があります。
+      </p>
+      <div class="hero-cta">
+        <a href="#tea-party" class="btn-hero-primary">
+          ☕ まずは茶話会に参加する
+        </a>
+        <a href="#contact" class="btn-hero-secondary">
+          ✏️ 応募する
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-nurse-icon">🏥</div>
+      <p class="hero-card-title">さくら訪問看護ステーションの特徴</p>
+      <div class="hero-features">
+        <div class="hero-feature">
+          <span class="hero-feature-icon">📅</span>
+          <span>土日休み・年間休日120日以上</span>
+        </div>
+        <div class="hero-feature">
+          <span class="hero-feature-icon">⏰</span>
+          <span>残業ほぼなし・ワークライフバランス重視</span>
+        </div>
+        <div class="hero-feature">
+          <span class="hero-feature-icon">💴</span>
+          <span>月給38万円〜（固定残業代込み）</span>
+        </div>
+        <div class="hero-feature">
+          <span class="hero-feature-icon">🚲</span>
+          <span>電動自転車貸与・移動らくらく</span>
+        </div>
+        <div class="hero-feature">
+          <span class="hero-feature-icon">🌱</span>
+          <span>未経験・ブランクOK・研修制度充実</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section" id="intro">
+  <div class="container">
+    <div class="intro-grid animate-on-scroll">
+      <div>
+        <div class="section-label">OUR MISSION</div>
+        <h2 class="section-title">一緒に理想の<br>訪問看護を<br>作りませんか？</h2>
+        <div class="divider"></div>
+        <p style="font-size:0.95rem;line-height:2;color:var(--text-muted)">
+          立ち上げ期だからこそ、あなたのアイデアや経験が<br>
+          そのままサービスの形になります。<br>
+          「こんな看護がしたかった」という想いを、<br>
+          ここで実現してください。
+        </p>
+        <br>
+        <p style="font-size:0.95rem;line-height:2;color:var(--text-muted)">
+          グループ全体で地域医療を20年以上支えてきた土台と、<br>
+          新しい挑戦を歓迎する風土があります。
+        </p>
+      </div>
+      <div class="intro-image">
+        🏡
+        <div class="intro-image-placeholder">スタッフ・施設の写真をここに配置</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAFF -->
+<section class="section section-alt" id="staff">
+  <div class="container">
+    <div class="animate-on-scroll" style="margin-bottom:3rem">
+      <div class="section-label">STAFF</div>
+      <h2 class="section-title">スタッフ</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="staff-card animate-on-scroll">
+      <div class="staff-photo">
+        👩‍⚕️
+        <div class="staff-photo-placeholder">管理者の写真をここに配置</div>
+      </div>
+      <div class="staff-info">
+        <div class="staff-title">さくら訪問看護ステーション 管理者</div>
+        <div class="staff-name">山田 花子（仮）</div>
+        <div class="staff-name-en">Yamada Hanako</div>
+        <div class="staff-bio">
+          <p>
+            私は15年間、急性期病院のICUや外科病棟で勤務してきました。慌ただしい病院の現場では、患者さんやご家族と十分に向き合う時間がなかなか取れず、「もっとその人の話を聞きたい」「退院後の生活まで見届けたい」という想いをずっと抱えていました。
+          </p>
+          <p>
+            ある日、退院した患者さんから「家に帰ったけど不安で…」という連絡をいただき、在宅医療の現場に飛び込むことを決意。訪問看護師として働く中で、「その人らしい暮らし」を支えることの大切さを深く実感しました。
+          </p>
+          <p>
+            今回開設する「さくら訪問看護ステーション」では、利用者様の生活背景や価値観を大切にしながら、地域で「いつでも頼れる存在」を目指します。一緒に創り上げてくれる仲間を、心からお待ちしています。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERVIEWS -->
+<section class="section" id="interviews">
+  <div class="container">
+    <div class="animate-on-scroll" style="margin-bottom:3rem;text-align:center">
+      <div class="section-label" style="display:block;text-align:center">INTERVIEW</div>
+      <h2 class="section-title section-title-center">インタビュー</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="interview-grid animate-on-scroll">
+      <div class="interview-card">
+        <div class="interview-thumb">
+          👩‍⚕️
+          <div class="interview-num">01</div>
+        </div>
+        <div class="interview-body">
+          <h4>急性期から在宅へ。<br>山田が選んだ「もうひとつの看護」</h4>
+          <a href="#" class="link-more">インタビューを読む →</a>
+        </div>
+      </div>
+      <div class="interview-card">
+        <div class="interview-thumb">
+          🏘️
+          <div class="interview-num">02</div>
+        </div>
+        <div class="interview-body">
+          <h4>なぜ今、この地域に<br>訪問看護ステーションが必要なのか</h4>
+          <a href="#" class="link-more">インタビューを読む →</a>
+        </div>
+      </div>
+      <div class="interview-card">
+        <div class="interview-thumb">
+          💬
+          <div class="interview-num">03</div>
+        </div>
+        <div class="interview-body">
+          <h4>「こうしたい」という想いを<br>形にできる職場を一緒に作る</h4>
+          <a href="#" class="link-more">インタビューを読む →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-banner animate-on-scroll" style="margin-top:3rem">
+      <div class="cta-banner-sub">＼ まずは気軽に話を聞いてみませんか？ ／</div>
+      <h3>茶話会に参加してみる</h3>
+      <a href="#tea-party" class="btn-cta-main">☕ 茶話会の詳細を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- MERITS -->
+<section class="section section-green" id="merit">
+  <div class="container">
+    <div class="animate-on-scroll" style="text-align:center;margin-bottom:3rem">
+      <div class="section-label" style="display:block;text-align:center">MERIT</div>
+      <h2 class="section-title section-title-center">さくら訪問看護で<br>働く魅力</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="merit-grid animate-on-scroll">
+      <div class="merit-card">
+        <div class="merit-icon">🌱</div>
+        <h4>オープニングだからこそ面白い</h4>
+        <p>ゼロから理想の訪問看護を作る立ち上げに参画できます。マニュアルに縛られず、あなたの経験やアイデアを活かした看護が実現できます。</p>
+      </div>
+      <div class="merit-card">
+        <div class="merit-icon">🏠</div>
+        <h4>暮らしに寄り添う看護</h4>
+        <p>個々の生活背景や価値観を大切に、「その人らしく」過ごせるケアを実践。病院では難しかった継続的・包括的なかかわりが可能です。</p>
+      </div>
+      <div class="merit-card">
+        <div class="merit-icon">⏱️</div>
+        <h4>ワークライフバランス重視</h4>
+        <p>土日休み・残業ほぼなし。1日の訪問は4〜6件程度で、記録もタブレットで効率化。プライベートと両立しやすい環境を整えています。</p>
+      </div>
+      <div class="merit-card">
+        <div class="merit-icon">👥</div>
+        <h4>あたたかいチームと人間関係</h4>
+        <p>スタッフにも利用者様にも優しい、穏やかな職場づくりを大切にしています。管理者に直接相談できる距離の近さも魅力です。</p>
+      </div>
+      <div class="merit-card">
+        <div class="merit-icon">📈</div>
+        <h4>予防から看取りまで一貫支援</h4>
+        <p>グループ全体で介護予防から看取りまでをサポート。多職種連携の中で、幅広い経験を積み専門性を高めることができます。</p>
+      </div>
+      <div class="merit-card">
+        <div class="merit-icon">💰</div>
+        <h4>充実した給与・待遇</h4>
+        <p>月給38万円〜（正看護師・正社員）。オンコール手当・緊急出勤手当も完備。社会保険・有給もしっかり整備しています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="section" id="schedule">
+  <div class="container">
+    <div class="animate-on-scroll" style="margin-bottom:3rem">
+      <div class="section-label">SCHEDULE</div>
+      <h2 class="section-title">1日のスケジュール</h2>
+      <div class="divider"></div>
+      <p style="font-size:0.9rem;color:var(--text-muted)">※正社員・月〜金勤務の場合のモデルスケジュールです</p>
+    </div>
+    <div class="schedule-list animate-on-scroll" style="border-radius:8px;overflow:hidden;box-shadow:var(--shadow)">
+      <div class="schedule-item">
+        <div class="schedule-time">8:30</div>
+        <div class="schedule-content">
+          <h4>出勤・朝礼</h4>
+          <p>1日のスケジュール確認、連絡事項の共有。訪問準備を済ませます。</p>
+        </div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">9:00</div>
+        <div class="schedule-content">
+          <h4>午前の訪問（1〜3件）</h4>
+          <p>電動自転車で出発。1件あたり30分〜1時間。バイタル測定・処置・コミュニケーションなど。</p>
+        </div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">12:00</div>
+        <div class="schedule-content">
+          <h4>昼休憩（1時間）</h4>
+          <p>移動時間を除き、しっかり1時間休憩できます。事務所に戻るか、自宅で休憩もOK。</p>
+        </div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">13:00</div>
+        <div class="schedule-content">
+          <h4>午後の訪問（2〜3件）+ 記録</h4>
+          <p>訪問の合間や訪問後にタブレットで記録。移動中に次の訪問の情報を確認します。</p>
+        </div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">17:00</div>
+        <div class="schedule-content">
+          <h4>帰所・申し送り</h4>
+          <p>記録の最終確認、管理者への情報共有。オンコール当番の確認。</p>
+        </div>
+      </div>
+      <div class="schedule-item">
+        <div class="schedule-time">17:30</div>
+        <div class="schedule-content">
+          <h4>退勤 🌸</h4>
+          <p>お疲れさまでした！残業はほぼありません。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEA PARTY -->
+<section class="section section-alt" id="tea-party">
+  <div class="container">
+    <div class="animate-on-scroll" style="text-align:center;margin-bottom:2.5rem">
+      <div class="section-label" style="display:block;text-align:center">TEA PARTY</div>
+      <h2 class="section-title section-title-center">お茶を飲みながら<br>お話ししませんか？</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="tea-intro animate-on-scroll">
+      <p>
+        「興味はあるけど、いきなり応募はハードルが高い…」<br>
+        そんな方のために、リラックスした雰囲気で話せる<strong>茶話会</strong>を開催しています。<br><br>
+        かしこまった説明会ではありません。<br>
+        管理者の山田と直接話せる、気軽な場です。<br>
+        「話を聞くだけ」「ちょっと気になる」という方も大歓迎！
+      </p>
+      <a href="#contact" class="btn-cta-main" style="margin:0 auto">
+        ☕ 茶話会に参加する（無料）
+      </a>
+    </div>
+
+    <div class="tea-menu-grid animate-on-scroll">
+      <div class="tea-menu-card">
+        <div class="tea-menu-thumb">
+          🏥
+          <div class="tea-menu-num">01</div>
+        </div>
+        <h4>さくらってどんなところ？</h4>
+        <p>訪問看護への想いと理念、グループの歴史をお伝えします。</p>
+      </div>
+      <div class="tea-menu-card">
+        <div class="tea-menu-thumb">
+          🏠
+          <div class="tea-menu-num">02</div>
+        </div>
+        <h4>働く場所を見てみよう！</h4>
+        <p>事務所や施設をご案内。雰囲気を肌で感じてください。</p>
+      </div>
+      <div class="tea-menu-card">
+        <div class="tea-menu-thumb">
+          💬
+          <div class="tea-menu-num">03</div>
+        </div>
+        <h4>仕事内容・待遇の説明</h4>
+        <p>訪問看護の仕事内容、給与、研修制度についてご説明。ご質問にもお答えします。</p>
+      </div>
+      <div class="tea-menu-card">
+        <div class="tea-menu-thumb">
+          👩‍⚕️
+          <div class="tea-menu-num">04</div>
+        </div>
+        <h4>管理者とおしゃべりタイム</h4>
+        <p>山田が訪問看護への想いや、どんな仲間と働きたいかを直接語ります。</p>
+      </div>
+      <div class="tea-menu-card">
+        <div class="tea-menu-thumb">
+          📝
+          <div class="tea-menu-num">05</div>
+        </div>
+        <h4>ちょこっとアンケート</h4>
+        <p>感想や疑問点など、教えていただけると嬉しいです。</p>
+      </div>
+      <div class="tea-menu-card" style="background:var(--primary);color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem;text-align:center;gap:1rem">
+        <div style="font-size:2.5rem">🌸</div>
+        <p style="font-size:0.88rem;line-height:1.8;color:rgba(255,255,255,0.9)">「ちょっと気になる…」大歓迎！まずはお気軽にご参加ください。</p>
+        <a href="#contact" style="background:var(--secondary);color:white;padding:0.6rem 1.2rem;border-radius:4px;font-size:0.85rem;font-weight:700">参加申し込み →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPE -->
+<section class="section" id="type">
+  <div class="container">
+    <div class="animate-on-scroll" style="text-align:center;margin-bottom:3rem">
+      <div class="section-label" style="display:block;text-align:center">FIT CHECK</div>
+      <h2 class="section-title section-title-center">さくら訪問看護に<br>向いている人・向いていない人</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="type-grid animate-on-scroll">
+      <div class="type-card type-card-good">
+        <div class="type-header">
+          <div class="type-icon">✅</div>
+          <h4>向いている人の特徴</h4>
+        </div>
+        <ul class="type-list">
+          <li>利用者様の「その人らしさ」を何より大切にできる方</li>
+          <li>新しいチームを一緒に創り上げることにワクワクできる方</li>
+          <li>変化を前向きに楽しみ、自ら成長し続けたい方</li>
+          <li>地域で暮らし続けることを支える看護に共感できる方</li>
+          <li>明るく素直に、チームでコミュニケーションを取れる方</li>
+          <li>病院勤務でギャップを感じ、在宅医療に興味がある方</li>
+        </ul>
+      </div>
+      <div class="type-card type-card-bad">
+        <div class="type-header">
+          <div class="type-icon">⚠️</div>
+          <h4>向いていない人の特徴</h4>
+        </div>
+        <ul class="type-list" style="--check-color: var(--text-muted)">
+          <li>利用者様の背景より、効率を優先してしまいがちな方</li>
+          <li>決まったマニュアルの中だけで仕事をしたい方</li>
+          <li>チームでの協力より、個人行動を好む方</li>
+          <li>変化を好まず、現状維持を最優先にしたい方</li>
+          <li>コミュニケーションを最低限に抑えたい方</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECRUITMENT -->
+<section class="section section-alt" id="recruitment">
+  <div class="container">
+    <div class="animate-on-scroll" style="margin-bottom:3rem">
+      <div class="section-label">RECRUITMENT</div>
+      <h2 class="section-title">募集要項</h2>
+      <div class="divider"></div>
+      <p style="font-size:0.88rem;color:var(--text-muted);background:var(--primary-light);padding:1rem 1.5rem;border-radius:8px;margin-bottom:2rem">
+        🌸 <strong>訪問看護 看護師</strong>（雇用形態：正社員・パート）を募集しています。
+      </p>
+    </div>
+    <div class="recruit-table animate-on-scroll">
+      <div class="recruit-row">
+        <div class="recruit-label">💼 職種</div>
+        <div class="recruit-value">
+          <span class="recruit-badge">正社員</span>
+          <span class="recruit-badge">パート</span>
+          看護師（訪問看護）
+        </div>
+      </div>
+      <div class="recruit-row">
+        <div class="recruit-label">💴 給与</div>
+        <div class="recruit-value">
+          <strong>◎ 正看護師・正社員：月給380,000円〜</strong><br>
+          パート：時給2,200円<br><br>
+          給与内訳<br>
+          ・基本給 330,000円〜<br>
+          ・固定残業代 50,000円（20時間分）<br>
+          ※3ヶ月後評価にて給与決定<br>
+          ・オンコール手当：1,000円〜1,500円/回<br>
+          ・緊急出勤手当：5,000円/回<br>
+          ・休日勤務手当：別途支給
+        </div>
+      </div>
+      <div class="recruit-row">
+        <div class="recruit-label">🎁 待遇・<br>福利厚生</div>
+        <div class="recruit-value">
+          <div class="welfare-tags">
+            <span class="welfare-tag">昇給あり</span>
+            <span class="welfare-tag">社会保険完備</span>
+            <span class="welfare-tag">交通費支給</span>
+            <span class="welfare-tag">制服貸与</span>
+            <span class="welfare-tag">電動自転車貸与</span>
+            <span class="welfare-tag">育児休暇実績あり</span>
+            <span class="welfare-tag">ダブルワークOK</span>
+            <span class="welfare-tag">有給（1時間単位）</span>
+            <span class="welfare-tag">子連れMTGOK</span>
+            <span class="welfare-tag">パート→正社員登用</span>
+          </div>
+          <br>
+          ・交通費支給（月25,000円まで）<br>
+          ・育児休暇取得実績あり<br>
+          ・タブレット・スマートフォン貸与（業務用）
+        </div>
+      </div>
+      <div class="recruit-row">
+        <div class="recruit-label">📋 応募資格</div>
+        <div class="recruit-value">
+          看護師免許をお持ちの方（臨床経験3年以上が望ましい）<br>
+          バイタル測定・採血・点滴管理・褥瘡処置などの基本技術をお持ちの方<br>
+          <span style="color:var(--primary);font-weight:700">在宅医療・訪問看護の経験がない方も大歓迎です</span>
+        </div>
+      </div>
+      <div class="recruit-row">
+        <div class="recruit-label">⏰ 勤務時間</div>
+        <div class="recruit-value">
+          <strong>正社員：</strong>月〜金 8:30〜17:30（休憩60分）<br>
+          オンコールあり（当番制）<br><br>
+          <strong>パート：</strong>午前のみ・午後のみ（週2日〜、3時間〜）<br>
+          残業なし・勤務時間相談OK
+        </div>
+      </div>
+      <div class="recruit-row">
+        <div class="recruit-label">🗓️ 休日休暇</div>
+        <div class="recruit-value">
+          土日祝休み／有給休暇（1時間単位取得可）<br>
+          夏季休暇（3日）／冬季休暇（4日）<br>
+          介護休暇・育児休暇・産前産後休暇
+        </div>
+      </div>
+      <div class="recruit-row">
+        <div class="recruit-label">📍 勤務地</div>
+        <div class="recruit-value">
+          ○○訪問看護ステーション<br>
+          東京都○○区○○○-○-○<br>
+          最寄駅から徒歩○分
+        </div>
+      </div>
+      <div class="recruit-row">
+        <div class="recruit-label">🔬 試用期間</div>
+        <div class="recruit-value">
+          試用期間あり（3ヶ月）<br>
+          ※雇用条件は本採用と同じ
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="section" id="flow">
+  <div class="container">
+    <div class="animate-on-scroll" style="text-align:center;margin-bottom:3rem">
+      <div class="section-label" style="display:block;text-align:center">FLOW</div>
+      <h2 class="section-title section-title-center">選考の流れ</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="flow-steps animate-on-scroll">
+      <div class="flow-step">
+        <div class="flow-num">
+          <span style="font-size:0.6rem;opacity:0.8">Step</span>
+          <span class="flow-num-sub">01</span>
+        </div>
+        <div class="flow-step-icon">☕</div>
+        <h4>茶話会（任意）</h4>
+        <p>まずは気軽に話を聞いてみましょう。選考への影響はありません。</p>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="flow-num">
+          <span style="font-size:0.6rem;opacity:0.8">Step</span>
+          <span class="flow-num-sub">02</span>
+        </div>
+        <div class="flow-step-icon">✏️</div>
+        <h4>書類応募</h4>
+        <p>フォームよりご応募ください。3営業日以内にご連絡します。</p>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="flow-num">
+          <span style="font-size:0.6rem;opacity:0.8">Step</span>
+          <span class="flow-num-sub">03</span>
+        </div>
+        <div class="flow-step-icon">💬</div>
+        <h4>面接</h4>
+        <p>管理者との1対1の面談。オンライン対応可。</p>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="flow-num">
+          <span style="font-size:0.6rem;opacity:0.8">Step</span>
+          <span class="flow-num-sub">04</span>
+        </div>
+        <div class="flow-step-icon">🌸</div>
+        <h4>採用・入職</h4>
+        <p>研修・同行訪問からスタート。安心してなじめます。</p>
+      </div>
+    </div>
+    <div class="flow-note animate-on-scroll">
+      💡 茶話会は選考とは完全に独立しています。「まずは話だけ聞きたい」という方も、ぜひお気軽にどうぞ。
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section section-alt" id="about">
+  <div class="container">
+    <div class="animate-on-scroll" style="margin-bottom:3rem">
+      <div class="section-label">ABOUT</div>
+      <h2 class="section-title">グループについて</h2>
+      <div class="divider"></div>
+      <p style="font-size:0.93rem;line-height:2;color:var(--text-muted)">
+        2000年の設立から25年以上、地域に根差した包括的な介護・医療サービスを展開。<br>
+        訪問看護事業が加わることで、介護予防から看取りまで一貫したサポートが可能になります。
+      </p>
+    </div>
+    <div class="about-services animate-on-scroll">
+      <div class="about-card">
+        <div class="about-card-icon">📋</div>
+        <h4>相談・ケアマネジメント</h4>
+        <p>一人ひとりの声を大切に、最適なケアプランを提供するケアプランセンター。</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon">🏠</div>
+        <h4>訪問サービス</h4>
+        <p>住み慣れた自宅で安心して生活できるよう支援する訪問看護・ヘルパーステーション。</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon">🏢</div>
+        <h4>通所サービス</h4>
+        <p>地域の皆様に信頼された、デイサービス・機能訓練特化型サービス。</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon">🌿</div>
+        <h4>多機能型サービス</h4>
+        <p>「通い」「訪問」「宿泊」を組み合わせ、在宅生活を柔軟に支援。</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon">🏡</div>
+        <h4>居住系サービス</h4>
+        <p>サービス付き高齢者向け住宅で、日常の安心とコミュニティを提供。</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon">💪</div>
+        <h4>健康関連サービス</h4>
+        <p>健康寿命の延伸を目指した介護予防プログラムや健康増進施設。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="animate-on-scroll" style="text-align:center;margin-bottom:3rem">
+      <div class="section-label" style="display:block;text-align:center">FAQ</div>
+      <h2 class="section-title section-title-center">よくある質問</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="faq-list animate-on-scroll">
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q">Q</span>
+          <span>訪問看護の経験がないのですが、大丈夫ですか？</span>
+          <span class="faq-toggle">＋</span>
+        </div>
+        <div class="faq-answer">
+          ご安心ください。訪問看護が初めての方でも安心できるよう、同行訪問や研修制度を整えています。管理者の山田自身も未経験から訪問看護を始めました。看護師としての臨床経験があれば、一緒にやっていきましょう。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q">Q</span>
+          <span>ブランクがあっても応募できますか？</span>
+          <span class="faq-toggle">＋</span>
+        </div>
+        <div class="faq-answer">
+          はい、大丈夫です。管理者の山田もブランク後に復帰した経験があります。以前の看護師としての経験をお持ちであれば問題なく復帰していただけます。不安な点は茶話会でも気軽にご相談ください。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q">Q</span>
+          <span>1人での訪問が不安です。サポート体制は？</span>
+          <span class="faq-toggle">＋</span>
+        </div>
+        <div class="faq-answer">
+          最初の1〜2ヶ月は先輩スタッフが同行しながら、ゆっくり業務に慣れていただきます。訪問中でも困ったときはいつでも電話で相談できる環境を整えています。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q">Q</span>
+          <span>1日の訪問件数はどのくらいですか？</span>
+          <span class="faq-toggle">＋</span>
+        </div>
+        <div class="faq-answer">
+          1日あたり4〜6件程度が平均的です。ご経験や勤務時間に応じて調整しますので、無理なく働けます。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q">Q</span>
+          <span>オンコール対応はありますか？</span>
+          <span class="faq-toggle">＋</span>
+        </div>
+        <div class="faq-answer">
+          正社員の場合はオンコール対応があります（当番制）。手当（1,000円〜/回、緊急出勤5,000円）も支給されます。パートの場合、基本的にオンコール対応はありません。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q">Q</span>
+          <span>病院勤務と何が違いますか？</span>
+          <span class="faq-toggle">＋</span>
+        </div>
+        <div class="faq-answer">
+          大きな違いは「一人ひとりと深く向き合える時間」です。処置よりも生活全体を見る視点が重要になり、ご家族との信頼関係づくりが仕事の核心になります。また、裁量が大きく自分でスケジュールを組んで動けるのも特徴です。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q">Q</span>
+          <span>訪問の移動手段は何ですか？</span>
+          <span class="faq-toggle">＋</span>
+        </div>
+        <div class="faq-answer">
+          基本的には会社から電動自転車を無償で貸与します。訪問エリアは事務所から半径3km圏内がほとんどです。
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span class="faq-q">Q</span>
+          <span>子育て中でも働けますか？</span>
+          <span class="faq-toggle">＋</span>
+        </div>
+        <div class="faq-answer">
+          はい、子育て中のスタッフも活躍できるよう環境を整えています。1時間単位の有給取得可、育児休暇実績あり、子連れミーティングOKなど、ライフステージに合わせた働き方をサポートしています。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section section-green" id="contact">
+  <div class="container">
+    <div class="animate-on-scroll" style="text-align:center;max-width:640px;margin:0 auto">
+      <div class="section-label" style="display:block;text-align:center">APPLY</div>
+      <h2 class="section-title section-title-center">一緒に新しい訪問看護を<br>作りませんか？</h2>
+      <div class="divider divider-center"></div>
+      <p style="font-size:0.95rem;color:var(--text-muted);margin-bottom:2.5rem;line-height:2">
+        「少し気になっている」という方は、まず茶話会へ。<br>
+        「ぜひ応募したい」という方は直接ご応募ください。
+      </p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem">
+        <a href="#" class="btn-cta-main">☕ 茶話会に参加する（無料）</a>
+        <a href="#" style="display:inline-flex;align-items:center;gap:0.5rem;padding:1rem 2rem;background:white;color:var(--primary);border-radius:6px;font-size:1rem;font-weight:700;border:2px solid var(--primary);transition:all 0.2s">✏️ 応募フォームへ</a>
+      </div>
+      <div style="background:white;border-radius:12px;padding:1.5rem;display:inline-flex;align-items:center;gap:1rem;box-shadow:var(--shadow)">
+        <span style="font-size:1.5rem">📞</span>
+        <div style="text-align:left">
+          <div style="font-size:0.75rem;color:var(--text-muted)">お電話でのお問い合わせ</div>
+          <a href="tel:00-0000-0000" style="font-size:1.4rem;font-weight:700;color:var(--primary)">00-0000-0000</a>
+          <div style="font-size:0.75rem;color:var(--text-muted)">平日 10:00〜17:00</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">🌸 さくら訪問看護ステーション（運営：株式会社○○）</div>
+    <div class="footer-info">
+      設立：2000年（平成12年）○月<br>
+      本社所在地：〒000-0000 東京都○○区○○○-○-○<br>
+      連絡先：00-0000-0000　受付時間 平日10:00〜17:00<br>
+      事業内容：訪問看護事業・居宅介護支援事業・介護サービス事業
+    </div>
+    <div class="footer-links">
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">利用規約</a>
+      <a href="#">会社概要</a>
+      <a href="#">お問い合わせ</a>
+    </div>
+    <div class="footer-copy">© 2025 株式会社○○ All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  // Scroll animation
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const answer = item.querySelector('.faq-answer');
+      const isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-answer').classList.remove('open');
+      });
+      // Toggle current
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.classList.add('open');
+      }
+    });
+  });
+</script>
+</body>
+</html>
